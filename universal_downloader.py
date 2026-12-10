@@ -134,5 +134,4 @@ class App:
 
 root = tk.Tk()
 app = App(root)
-
 root.mainloop()
