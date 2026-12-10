@@ -134,4 +134,7 @@ class App:
 
 root = tk.Tk()
 app = App(root)
+
 root.mainloop()
+
+# this is a single line comment 
