@@ -138,6 +138,5 @@ app = App(root)
 
 root.mainloop()
 
-how the hell are you doing
 
 
